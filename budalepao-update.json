@@ -1,17 +1,18 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 516,
-  "name": "5.0.16",
+  "ver": 517,
+  "name": "5.0.17",
   "min": 0,
-  "size": 2281594,
-  "sha256": "a89a2aae3dbe409e575e17ec3b306d36d8dc04911c088d4128f0efea28fcf2fc",
-  "note": "v5.0.16\n· 解决打卡点异常问题：以前本场必过点只上报前两个，碰上派 3 个、4 个点的学校，服务端收到的打卡条数对不上，跑完就提示打卡点异常；现在本场要踩几个点就上报几个。\n· 其余功能与 5.0.15 一致。",
+  "size": 2285690,
+  "sha256": "3f96efc6b8db5572ebe692c7bc87a5e647e153b5a83afb73893d71c581724d2d",
+  "note": "v5.0.17\n· 修「点更新下载完就闪退」：校验安装包的函数是反编译留下的空壳，一下载到 100% 就抛异常闪退，所以以前点更新永远装不上。现在真的算 sha256 了。\n· 下载支持断点续传：手机网络下到一半被掐断，会从断点接着下，不再一次失败就换源；进度条能取消。\n· 清单拉不到时说清楚「这是上次的缓存」并给下载页，不再冒充「已是最新」。\n· 其余功能与 5.0.16 一致。",
   "page": "https://gitee.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk",
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk"
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.17.apk",
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.17.apk",
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.17.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.17.apk"
   ]
 }
