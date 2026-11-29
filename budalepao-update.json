@@ -1,17 +1,17 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 515,
-  "name": "5.0.15",
+  "ver": 516,
+  "name": "5.0.16",
   "min": 0,
   "size": 2281594,
-  "sha256": "af4a71f558033c3d3225b75bb1e9d6143700f77127e667e4d8af6480580e0ef0",
-  "note": "v5.0.15\n· 开发者留言开头加了一段（用户原话照抄）：首次使用及其不稳定，要多试几次；令牌的关键是让步道乐跑自己发包，跳过去以后让本体尽量刷新，拿到新包基本就有令牌了，然后手动回助手、清掉步道乐跑后台。\n· 其余功能与 5.0.14 一样，没有别的改动。",
+  "sha256": "a89a2aae3dbe409e575e17ec3b306d36d8dc04911c088d4128f0efea28fcf2fc",
+  "note": "v5.0.16\n· 解决打卡点异常问题：以前本场必过点只上报前两个，碰上派 3 个、4 个点的学校，服务端收到的打卡条数对不上，跑完就提示打卡点异常；现在本场要踩几个点就上报几个。\n· 其余功能与 5.0.15 一致。",
   "page": "https://gitee.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.15.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.15.apk",
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.15.apk"
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk",
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.16.apk"
   ]
 }
