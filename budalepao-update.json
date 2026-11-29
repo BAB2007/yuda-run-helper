@@ -1,18 +1,18 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 517,
-  "name": "5.0.17",
+  "ver": 518,
+  "name": "5.0.18",
   "min": 0,
   "size": 2285690,
-  "sha256": "496de98619d4e57013247db5f5b3496d6f7b9959baab89b6921bdff414e4097b",
-  "note": "v5.0.17\n· 修「点更新下载完就闪退」：校验安装包的函数是反编译留下的空壳，一下载到 100% 就抛异常闪退，所以以前点更新永远装不上。现在真的算 sha256 了。\n· 下载支持断点续传：手机网络下到一半被掐断，会从断点接着下，不再一次失败就换源；进度条能取消。\n· 清单拉不到时说清楚「这是上次的缓存」并给下载页，不再冒充「已是最新」。\n· 其余功能与 5.0.16 一致。",
+  "sha256": "55100db347ca72b8cd751b87f7bf139d71c29273bbe746de96add3229cc9d308",
+  "note": "v5.0.18\n· 修「路线规划里必过打卡点永远是 2 个」：规则里那两个字段在 time_rule_arr[0] 里，以前只读顶层读不到，于是一路退到兜底 2。现在按本校 point_num_online / min_log_num 取较大者 —— 学校要 3 个就分 3 个，上报的点数也跟着走。\n· 规划界面写明这个数字的来源；顺带清掉几处写死 2 的文案。\n· 其余功能与 5.0.17 一致。",
   "page": "https://gitee.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.17.apk",
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.17.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.17.apk",
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.17.apk"
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.18.apk",
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.18.apk",
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.18.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.18.apk"
   ]
 }
