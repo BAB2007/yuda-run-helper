@@ -1,18 +1,16 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 519,
-  "name": "5.0.19",
+  "ver": 520,
+  "name": "5.0.20",
   "min": 0,
   "size": 2289786,
-  "sha256": "160282c1b3a5daccf47034de8ac6c3fe02f8779467bad96e0194c5fe08de6b06",
-  "note": "v5.0.19\n可适配多校区学校，解决路线规划无法正确显示打卡点问题。\n· 多校区：GetAllZone 回的是全平台跑区（实测 1865 条 / 1018 所学校，46.4% 的学校有 2 条以上），而它没有 is_default，本地只能按 school_id 取第一条。以前和服务端 beforeRun 指定的 run_zone_id 不是同一条时，只换 game_id、点表还是错校区那份 —— 登记的是 A 校区、上报的点 id 是 B 校区的。现在一律以服务端那条为准，并且当场重取点表。\n· 打卡点显示：点表与跑区框不重叠（就是换校区了）时按点表重算框，有点出框时把框扩到覆盖全部点。以前地图按框定位，点全被画到屏幕外，看着就是「路线规划里没有打卡点」。\n· 点表清洗：跑区点表里混着「电子围栏」（实测某跑区 22 条里 8 条），离真打卡点最近只有 4.1 m，手绘线一画偏就把必过点认成围栏 id（本场点表里根本没有的 id）→ 服务端判打卡点异常。现在建点池先剔掉围栏/停用点。\n· beforeRun 没下发点表坐标的学校：规划页按跑区补拉一次（同样剔围栏），不再只撒假候选。\n· 规则面板多两行：本场跑区（id/名字/这份账号有几个跑区）、点表几个坐标及其来源。",
-  "page": "https://gitee.com/BAB2007/budalepao-run-helper",
+  "sha256": "be1b7d48fd5cea6e46d3ad9e8b3f027d2e8e0f5fb4f792b86fc03d90844892c6",
+  "note": "v5.0.20\n打卡点「🔄 刷新点」点一下就按本校要求重新随机一组必过点；去掉「已用」标记。\n· 刷新点：以前这个按钮只向服务端要一次点表，点表没变时点了等于没反应，个数也不跟本校要求走。现在它做两件事：① 要一次最新点表（服务端没下发坐标就按跑区补拉）；② 按本校规则（point_num_online / min_log_num，取较大者）重新随机一组必过打卡点，个数就是本校要几个。拉不到网也不空手 —— 按本地那份点表照样重抽一组，提示里直接写明「已按本地点表换了一组点」和换成了哪几个。\n· 抽点方式：随机但要「连得起来」—— 先随机挑一个锚点（优先避开上一场报过的），再从离它最近的一小撮里随机取剩下的，一组点总落在同一片地上，画一条线走过去就能全踩到。纯随机在点表几十个点、或者学校有多个校区时经常抽出一东一西，那条线根本画不合法（过点 25 m、里程区间、不出跑区三条互相顶）。\n· 去掉「已用」标记：地图上本场没选中的打卡点现在长得完全一样，不再有几个是灰底 +「已用」。「一场一换」照旧生效 —— 抽点时内部会避开上一场报过的点，只是不再画在地图上。\n· 顺手修：刷新拿到的点表以前在某些学校（beforeRun 不给刷脸字段的那类）存不住，重启会退回旧表；现在点表带自己的时间戳单独落盘，谁新听谁的，换跑区/换校区自动作废。",
+  "page": "https://github.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B-%E9%80%9A%E7%94%A8%E7%89%88-v5.0.19.apk",
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.19.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.19.apk",
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.19.apk"
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.20.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.20.apk"
   ]
 }
