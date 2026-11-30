@@ -1,16 +1,17 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 522,
-  "name": "5.0.22",
+  "ver": 523,
+  "name": "5.0.23",
   "min": 0,
-  "size": 2297978,
-  "sha256": "40cabab8fdd06f819ed2dfa739eab820baa1c9095407f0f03de5fa967297b954",
-  "note": "v5.0.22\n日志「复制不全」真的修好了：完整日志现在落盘，复制不再截断，另加一颗「导出日志」发整份文件。\n· 以前「复制日志」复制的是界面那块缓冲 —— 超过 20 万字就从头上删一半，早的那段（往往正是本场开跑那几行）就没了，所以总像「中间少一截」。现在每行同时写进 files/log_full.log（当前 3 MB + 上一份 3 MB），复制/导出读的是盘上这份，一行不少。\n· 剪贴板装不下时不再悄悄砍头：给「开头 + 结尾」，中间省了多少字明写在正中间，并提示去点「📤 导出日志」。写完还会回读校验，真进去了多少字就报多少字。\n· 新增「📤 导出日志」：把完整日志写成 txt，直接调系统分享面板发给 QQ / 微信 / 邮件 —— 是文件，聊天框截不断它。\n· 界面那块日志照旧只看最近 20 万字（为了不卡），但顶上会写「上面已经滚走 N 行」。\n· 「🧹 清空」连盘上那份一起清，不再出现「清空以后复制又能捞回旧内容」。\n· 自检口：am start --es selftest copylog（只验复制）/ exportlog（连导出文件一起验），八项对账。\n· 文档：两份公开说明里关于匿名统计的那张表收成一句话。",
+  "size": 2302074,
+  "sha256": "076f85e885e52f01a7bd0e6bddf6c8caa6a43348244ee18b816fa4319806853b",
+  "note": "v5.0.23\n更新源双通道：Gitee 和 GitHub 都指向，一个不通立刻换另一个。\n· 清单（update.json）按 Gitee → GitHub Raw → jsDelivr 依次问，第一条通的就用；拉通的那条记在本地，下次先走它，不再每次先等一遍死源。\n· 安装包同样三源冗余，顺序跟清单走：清单从哪个主机拉通，那个主机上的包排最前；一个源没进展立刻换下一个（以前一个死源要白等两次连接超时，现在第一遍只试一次）。\n· 单个源的等待加了硬上限（6 秒；DNS 解析也算在内），一次检查最多十几秒，不会卡到五十秒。\n· 界面上「这次没拉到更新清单」那行会写成 gitee.com✗403 raw.githubusercontent.com✗超时 这种，谁不通一眼看得出。\n· 自检口：am start --es selftest upd（真连一遍 + 死源排第一 + 回环演练）。",
   "page": "https://github.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.22.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.22.apk"
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.23.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.23.apk",
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.23.apk"
   ]
 }
