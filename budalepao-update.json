@@ -1,17 +1,22 @@
 {
   "schema": 1,
   "app": "com.ledao.univ",
-  "ver": 523,
-  "name": "5.0.23",
+  "ver": 549,
+  "name": "5.0.49",
   "min": 0,
-  "size": 2302074,
-  "sha256": "076f85e885e52f01a7bd0e6bddf6c8caa6a43348244ee18b816fa4319806853b",
-  "note": "v5.0.23\n更新源双通道：Gitee 和 GitHub 都指向，一个不通立刻换另一个。\n· 清单（update.json）按 Gitee → GitHub Raw → jsDelivr 依次问，第一条通的就用；拉通的那条记在本地，下次先走它，不再每次先等一遍死源。\n· 安装包同样三源冗余，顺序跟清单走：清单从哪个主机拉通，那个主机上的包排最前；一个源没进展立刻换下一个（以前一个死源要白等两次连接超时，现在第一遍只试一次）。\n· 单个源的等待加了硬上限（6 秒；DNS 解析也算在内），一次检查最多十几秒，不会卡到五十秒。\n· 界面上「这次没拉到更新清单」那行会写成 gitee.com✗403 raw.githubusercontent.com✗超时 这种，谁不通一眼看得出。\n· 自检口：am start --es selftest upd（真连一遍 + 死源排第一 + 回环演练）。",
-  "page": "https://github.com/BAB2007/budalepao-run-helper",
+  "size": 3485971,
+  "sha256": "e4aa15ba8df5dec75c9a9ad9a4cf2f62a4581e955f7caae5efe9e2b7472edea1",
+  "note": "宇达版停止维护，已由「步道乐跑助手（通用版）」平替。\n注意：这次装的是通用版，是另一个 App（包名 com.ledao.univ），不会覆盖宇达版；装好后在通用版里重新提取令牌、上传人脸，再把宇达版卸载就行。\n通用版支持任意学校，以后只在它那里更新。",
+  "notice": "宇达版停止维护，后续只维护「步道乐跑助手（通用版）」。\n点更新装好通用版后，请在通用版里重新提取令牌、上传人脸；确认能用后把宇达版卸载。\n通用版仓库：https://github.com/BAB2007/budalepao-run-helper （Gitee 同步：https://gitee.com/BAB2007/budalepao-run-helper）",
+  "notice_id": 2,
+  "notice_wait": 5,
+  "notice_red": "宇达版已停止维护，请更新到通用版（新 App，不覆盖旧版）",
+  "page": "https://gitee.com/BAB2007/budalepao-run-helper",
   "ping": "",
   "urls": [
-    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.23.apk",
-    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.23.apk",
-    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.23.apk"
+    "https://gitee.com/BAB2007/yuda-run-helper/raw/main/%E5%AE%87%E8%BE%BE%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B_%E9%80%9A%E7%94%A8%E7%89%88/%E5%AE%87%E8%BE%BE%E6%AD%A5%E9%81%93%E4%B9%90%E8%B7%91%E5%8A%A9%E6%89%8B_%E9%80%9A%E7%94%A8%E7%89%88-v5.0.49.apk",
+    "https://gitee.com/BAB2007/budalepao-run-helper/raw/main/LedaoUniversal-v5.0.49.apk",
+    "https://raw.githubusercontent.com/BAB2007/budalepao-run-helper/main/LedaoUniversal-v5.0.49.apk",
+    "https://cdn.jsdelivr.net/gh/BAB2007/budalepao-run-helper@main/LedaoUniversal-v5.0.49.apk"
   ]
 }
