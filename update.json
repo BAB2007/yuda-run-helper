@@ -6,7 +6,7 @@
   "min": 0,
   "size": 3485971,
   "sha256": "e4aa15ba8df5dec75c9a9ad9a4cf2f62a4581e955f7caae5efe9e2b7472edea1",
-  "note": "宇达版停止维护，已由「步道乐跑助手（通用版）」平替。\n注意：这次装的是通用版，是另一个 App（包名 com.ledao.univ），不会覆盖宇达版；装好后在通用版里重新提取令牌、上传人脸，再把宇达版卸载就行。\n通用版支持任意学校，以后只在它那里更新。",
+  "note": "本次更新自动更新到通用版，以后宇达版不在进行维护",
   "notice": "宇达版停止维护，后续只维护「步道乐跑助手（通用版）」。\n点更新装好通用版后，请在通用版里重新提取令牌、上传人脸；确认能用后把宇达版卸载。\n通用版仓库：https://github.com/BAB2007/budalepao-run-helper （Gitee 同步：https://gitee.com/BAB2007/budalepao-run-helper）",
   "notice_id": 2,
   "notice_wait": 5,
